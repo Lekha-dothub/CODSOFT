@@ -1,0 +1,19 @@
+body{
+    font-family: Arial;
+    text-align: center;
+    background: #f0f0f0;
+}
+
+.container{
+    margin-top: 40px;
+}
+
+button{
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+img{
+    margin-top: 20px;
+    border-radius: 10px;
+}
